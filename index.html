@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Antorcha - La Verdad en Smallville High</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-antorcha shadow-sm">
+
+        <div class="container-fluid px-4">
+
+           <a class="navbar-brand text-warning me-4" href="index.html">
+                <i class="bi bi-fire me-1"></i>La Antorcha
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contactos.html">Contactos</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control form-control-sm me-2" type="search" placeholder="Buscar">
+                    <button class="btn btn-warning btn-sm fw-bold" type="submit">Buscar</button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div id="carouselPlaneta" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="img/SmallvilleHS.webp" class="d-block w-100" alt="Smallville High School">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="fw-bold">Edición Especial Smallville High</h2>
+                    <p>La voz estudiantil más audaz de Kansas desde los pasillos de los Crows.</p>
+                </div>
+            </div>
+            
+            <div class="carousel-item">
+                <img src="img/Smallville.webp" class="d-block w-100" alt="Investigación en Smallville">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="fw-bold">Expedientes Smallville</h2>
+                    <p>Los sucesos inexplicables del pueblo bajo la lupa de Chloe Sullivan.</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="img/Luthorcorp.webp" class="d-block w-100" alt="LuthorCorp bajo investigación">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2 class="fw-bold">Informe LuthorCorp</h2>
+                    <p>Lo que ocurre detrás de las puertas de la Planta 3.</p>
+                </div>
+            </div>
+             
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselPlaneta" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselPlaneta" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+
+    </div>
+
+    <main class="container my-5">
+
+        <div class="row align-items-center mb-5 g-4">
+
+            <div class="col-lg-7">
+                <h1 class="display-5 fw-bold text-uppercase">Periódico La Antorcha</h1>
+                <p class="lead text-muted">El símbolo de la verdad y el periodismo de investigación en Smallville High.</p>
+                <div class="d-flex gap-2">
+                    <a href="#titulares" class="btn btn-danger">Leer titulares</a>
+                    <a href="contactos.html" class="btn btn-outline-dark">Enviar una primicia</a>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="card shadow-sm borde-antorcha">
+                    <div class="card-body">
+                        <h4 class="card-title fw-bold">El Muro de lo Insólito</h4>
+                        <p class="card-text text-muted mb-0">Archivos directos desde el tablero de Chloe: meteoritos, fenómenos extraños y pistas anónimas en el condado de Lowell.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="p-4 p-md-5 mb-5 bg-dark text-white rounded-3 shadow">
+
+            <span class="badge bg-warning text-dark mb-2">Exclusiva del día</span>
+            <h3 class="fw-bold">¿Quién es el misterioso salvador de Smallville?</h3>
+            <p class="text-light">Testigos aseguran haber visto un destello de velocidad deteniendo accidentes en segundos. Nuestro equipo sigue el rastro.</p>
+            <div class="d-flex gap-2 mt-3">
+                <a href="nosotros.html" class="btn btn-warning btn-sm fw-bold">Conoce al equipo</a>
+                <a href="contactos.html" class="btn btn-outline-light btn-sm">Reportar avistamiento</a>
+            </div>
+
+        </div>
+
+
+        <h2 id="titulares" class="fw-bold text-uppercase mb-4">Titulares de Hoy</h2>
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="bg-white rounded shadow-sm borde-antorcha h-100 d-flex flex-column overflow-hidden caja-noticia">
+                        <img src="img/Lluvia.webp" class="img-fluid noticia-img" alt="Lluvia de meteoritos">
+                        <div class="p-3 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">Aniversario en Smallville</h5>
+                            <p class="text-muted flex-grow-1">A años de la lluvia de meteoritos, los habitantes recuerdan cómo cambió el pueblo para siempre.</p>
+                            <a href="#" class="btn btn-sm btn-outline-danger mt-2 align-self-start">Leer reportaje</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="bg-white rounded shadow-sm borde-antorcha h-100 d-flex flex-column overflow-hidden caja-noticia">
+                        <img src="img/Lex.png" class="img-fluid noticia-img" alt="Lex Luthor">
+                        <div class="p-3 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">Proyectos de LuthorCorp</h5>
+                            <p class="text-muted flex-grow-1">Investigación especial sobre los nuevos laboratorios tecnológicos instalados en las afueras.</p>
+                            <a href="#" class="btn btn-sm btn-outline-danger mt-2 align-self-start">Leer reportaje</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="bg-white rounded shadow-sm borde-antorcha h-100 d-flex flex-column overflow-hidden caja-noticia">
+                        <img src="img/Roca.webp" class="img-fluid noticia-img" alt="Roca de meteorito">
+                        <div class="p-3 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">Los Archivos de La Antorcha</h5>
+                            <p class="text-muted flex-grow-1">Chloe Sullivan comparte cómo las investigaciones escolares destapan los mayores secretos de Smallville.</p>
+                            <a href="#" class="btn btn-sm btn-outline-danger mt-2 align-self-start">Leer reportaje</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-auto">
+
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <p class="mb-2 mb-md-0 small">Periódico La Antorcha — Todos los derechos reservados.</p>
+            <div class="d-flex gap-3 small">
+                <a href="index.html" class="text-white text-decoration-none">Inicio</a>
+                <a href="nosotros.html" class="text-white text-decoration-none">Nosotros</a>
+                <a href="contactos.html" class="text-white text-decoration-none">Contactos</a>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+</body>
+</html>

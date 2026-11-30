@@ -1,0 +1,67 @@
+body {
+    background-color: #f4f1ea;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Courier Prime', monospace;
+    color: #1e1e1e;
+}
+
+.navbar-antorcha {
+    background-color: #990000;
+    border-bottom: 3px solid #ffc107;
+}
+
+.navbar-brand {
+    font-family: 'Pirata One';
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    line-height: 1;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Merriweather', serif;
+    letter-spacing: -0.5px;
+}
+
+h1 {
+    border-bottom: 3px double #212529;
+    padding-bottom: 12px;
+    display: inline-block;
+}
+
+main {
+    flex-grow: 1;
+}
+
+.carousel-item img {
+    height: 420px;
+    object-fit: cover;
+    filter: brightness(0.7);
+}
+
+.noticia-img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.borde-antorcha {
+    border-top: 4px solid #990000;
+    box-shadow: 0 -2px 0 #ffc107;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.caja-noticia:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.equipo-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    object-position: top;
+    border: 3px solid #ffc107;
+}
