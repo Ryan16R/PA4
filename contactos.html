@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos - Periódico La Antorcha</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pirata+One&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-antorcha shadow-sm">
+
+        <div class="container-fluid px-4">
+
+            <a class="navbar-brand text-warning me-4" href="index.html">
+                <i class="bi bi-fire me-1"></i>La Antorcha
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav me-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contactos.html">Contactos</a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control form-control-sm me-2" type="search" placeholder="Buscar">
+                    <button class="btn btn-warning btn-sm fw-bold" type="submit">Buscar</button>
+                </form>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <main class="container my-5">
+
+        <div class="text-center mb-5">
+            <h1 class="display-5 fw-bold text-uppercase">Contáctanos</h1>
+            <p class="lead text-muted">¿Tienes una pista confidencial, un avistamiento en Smallville o deseas escribirnos? Déjanos tu mensaje aquí.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-6">
+
+                <div class="bg-white rounded shadow-sm borde-antorcha p-4 h-100">
+
+                    <h4 class="fw-bold mb-3">Envíanos tu primicia</h4>
+
+                    <form>
+
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <label for="nombre" class="form-label">Nombre completo</label>
+                                <input type="text" class="form-control" id="nombre" placeholder="Ej. Pete Ross" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="correo" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correo" placeholder="nombre@smallvillehigh.edu" required>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="motivo" class="form-label">Motivo de contacto</label>
+                                <select class="form-select" id="motivo" required>
+                                    <option value="" selected disabled>Selecciona una opción...</option>
+                                    <option value="primicia">Enviar pista o primicia estudiantil</option>
+                                    <option value="muro">Reporte para El Muro de lo Insólito</option>
+                                    <option value="suscripcion">Suscripción al boletín de Smallville High</option>
+                                    <option value="carta">Carta a la editora (Chloe Sullivan)</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="mensaje" class="form-label">Mensaje o detalle del reporte</label>
+                                <textarea class="form-control" id="mensaje" rows="4" placeholder="Escribe los detalles de tu pista aquí..." required></textarea>
+                            </div>
+
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="terminos" required>
+                                    <label class="form-check-label small text-muted" for="terminos">
+                                        Acepto los términos de confidencialidad y protección de fuentes.
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="col-12 d-flex gap-2">
+                                <button type="submit" class="btn btn-danger">
+                                    <i class="bi bi-send me-1"></i>Enviar reporte
+                                </button>
+                                <button type="reset" class="btn btn-outline-secondary">Limpiar</button>
+                            </div>
+
+                        </div>
+                    
+                    </form>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+               <div class="bg-white rounded shadow-sm borde-antorcha p-4 h-100 d-flex flex-column">
+                    <h4 class="fw-bold mb-3">Oficina de Redacción</h4>
+                    <p class="text-muted">Estamos listos para recibir denuncias estudiantiles, pistas anónimas o atender consultas en nuestra sede de la preparatoria.</p>
+
+                    <ul class="list-unstyled mb-4">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt-fill text-danger me-2"></i>
+                            <strong>Dirección:</strong> Preparatoria Smallville, Salón 204, Smallville, Kansas
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone-fill text-danger me-2"></i>
+                            <strong>Teléfono:</strong> (555) 019-1989 (Línea directa de La Antorcha)
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-clock-fill text-danger me-2"></i>
+                            <strong>Horario:</strong> Lun – Vie de 7:30 a.m. a 5:00 p.m.
+                        </li>
+                    </ul>
+
+                    <img src="img/Laantorcha.jpg" class="img-fluid rounded shadow-sm mt-auto" alt="Oficina de redacción de La Antorcha">
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-auto">
+
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <p class="mb-2 mb-md-0 small">Periódico La Antorcha — Siempre cerca de la verdad.</p>
+            <div class="d-flex gap-3 small">
+                <a href="index.html" class="text-white text-decoration-none">Inicio</a>
+                <a href="nosotros.html" class="text-white text-decoration-none">Nosotros</a>
+                <a href="contactos.html" class="text-white text-decoration-none">Contactos</a>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+</body>
+</html>
